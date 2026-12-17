@@ -125,8 +125,12 @@
 html {
   scroll-behavior: smooth;
   overflow-x: hidden;
+  overflow-x: clip;
   min-height: 100%;
 }
 body {
   min-height: 100%;
+  /* Prevent slide-in animations (x offsets) from widening the page on mobile */
+  overflow-x: hidden;
+  overflow-x: clip;
 }

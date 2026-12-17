@@ -41,12 +41,6 @@ const NakliyeSteps = () => {
         className="w-full lg:w-1/2 text-gray-800 flex flex-col gap-8"
       >
         <div>
-          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-50 to-cyan-50 border border-blue-200 rounded-full px-5 py-2 mb-4">
-            <svg className="w-4 h-4 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
-              <path fillRule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clipRule="evenodd" />
-            </svg>
-            <span className="text-sm font-bold text-blue-900">SÜREÇ ADIMLARI</span>
-          </div>
           <h2 className="text-4xl md:text-5xl font-black text-slate-900 leading-tight">
             AKR Nakliyat ile Güvenli <br />
             <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
@@ -72,7 +66,7 @@ const NakliyeSteps = () => {
               </div>
               <div className="flex-1">
                 <div className="flex items-center gap-2 mb-1">
-                  <span className="text-xs font-black text-cyan-700 bg-cyan-50 border border-cyan-100 rounded-full px-3 py-1">ADIM {index + 1}</span>
+                  <span className="text-2xl font-black leading-none bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">{index + 1}</span>
                   <div className="h-px flex-1 bg-gradient-to-r from-cyan-300/70 to-transparent" />
                 </div>
                 <h4 className="text-lg font-bold text-slate-900 mb-1">{item.title}</h4>

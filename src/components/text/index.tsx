@@ -32,13 +32,6 @@ const ServicesSection = () => {
     <section className="w-full px-4 py-20 bg-gradient-to-b from-white via-slate-50 to-white">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-50 to-cyan-50 border border-blue-200 rounded-full px-6 py-2 mb-4">
-            <svg className="w-4 h-4 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
-              <path fillRule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clipRule="evenodd" />
-              <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z" />
-            </svg>
-            <span className="text-sm font-bold text-blue-900">HİZMETLERİMİZ</span>
-          </div>
           <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900">
             AKR Ticaret <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">Hizmetleri</span>
           </h3>

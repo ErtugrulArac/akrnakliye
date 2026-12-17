@@ -37,17 +37,6 @@ export default function Hakkimizda() {
         <div className="absolute top-1/2 left-1/3 w-80 h-80 bg-indigo-500/5 rounded-full blur-3xl" />
 
         <div className="relative z-10 max-w-6xl mx-auto">
-          {/* Badge */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="inline-flex items-center gap-3 mb-10 bg-cyan-50 border border-cyan-200 rounded-full px-6 py-3 hover:border-cyan-300 transition"
-          >
-            <div className="w-2.5 h-2.5 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full animate-pulse" />
-            <span className="text-sm font-semibold text-cyan-900">HAKKIMIZDA / KİMİZ / NİYETİMİZ</span>
-          </motion.div>
-
           {/* Main Title */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -261,17 +250,6 @@ export default function Hakkimizda() {
             <div className="relative z-10 text-center space-y-12">
             {/* Title Section */}
             <div className="space-y-6">
-              <motion.div
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-50 to-blue-50 border border-cyan-200 rounded-full px-6 py-2.5 mb-4"
-              >
-                <div className="w-2 h-2 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full animate-pulse" />
-                <span className="text-sm font-bold text-cyan-900">HEMEN BAŞLAYALIM</span>
-              </motion.div>
-              
               <h2 className="text-4xl md:text-6xl font-black text-slate-900 leading-tight">
                 Birlikte Büyüyelim
               </h2>

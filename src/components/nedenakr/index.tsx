@@ -37,13 +37,6 @@ export default function TestimonialsCarousel() {
     <section className="bg-gradient-to-b from-white via-slate-50 to-white py-24 px-4">
       <div className="mx-auto max-w-6xl">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-50 to-blue-50 border border-cyan-200 rounded-full px-6 py-2 mb-4">
-            <svg className="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
-              <path d="M2 5a2 2 0 012-2h7a2 2 0 012 2v4a2 2 0 01-2 2H9l-3 3v-3H4a2 2 0 01-2-2V5z" />
-              <path d="M15 7v2a4 4 0 01-4 4H9.828l-1.766 1.767c.28.149.599.233.938.233h2l3 3v-3h2a2 2 0 002-2V9a2 2 0 00-2-2h-1z" />
-            </svg>
-            <span className="text-sm font-bold text-cyan-900">MÜŞTERİ GÖRÜŞLERİ</span>
-          </div>
           <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-4">
             Müşterilerimiz <span className="bg-gradient-to-r from-cyan-600 to-blue-600 bg-clip-text text-transparent">Ne Diyor?</span>
           </h2>

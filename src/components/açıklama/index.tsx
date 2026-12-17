@@ -63,10 +63,6 @@ const FeaturesSection = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-50 to-blue-50 border border-cyan-200 rounded-full px-6 py-2 mb-4">
-            <div className="w-2 h-2 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full animate-pulse" />
-            <span className="text-sm font-bold text-cyan-900">ÖZELLİKLERİMİZ</span>
-          </div>
           <h2 className="text-3xl md:text-4xl font-black text-slate-900 mb-3">Neden AKR Lojistik?</h2>
           <p className="text-slate-600 max-w-2xl mx-auto">Profesyonel ekibimiz ve modern araç filomuzla güvenilir hizmet sunuyoruz</p>
         </motion.div>

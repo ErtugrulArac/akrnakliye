@@ -27,13 +27,6 @@ export default function IletisimPage() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-50 to-blue-50 border border-cyan-200 rounded-full px-6 py-2 mb-4">
-            <svg className="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
-              <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
-              <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
-            </svg>
-            <span className="text-sm font-bold text-cyan-900">İLETİŞİM</span>
-          </div>
           <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-4">
             Bizimle <span className="bg-gradient-to-r from-cyan-600 to-blue-600 bg-clip-text text-transparent">İletişime Geçin</span>
           </h2>
